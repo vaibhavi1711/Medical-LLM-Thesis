@@ -1,0 +1,25 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large / regenerable data
+data/raw/
+data/reference/
+
+# Results are regenerable from experiments but we DO want to track
+# final results/figures for the thesis, so they are not ignored here.
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,273 @@
+{
+  "medmcqa": {
+    "2e82399f-9cef-4ba7-ae0e-9424c0efc321": {
+      "original": "Which of the following is not a tumor suppressor gene?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "Among the following, which one is not considered a tumor suppressor gene?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Which option listed below is not considered a tumor suppressor gene?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "dee8c0a8-bcc0-4f67-815f-4a7b1c0963bc": {
+      "original": "Localized Juvenile Periodontitis- primary pathogen is",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "What is the main pathogen associated with Localized Juvenile Periodontitis?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "What is the primary pathogen responsible for Localized Juvenile Periodontitis?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "772be35c-73b9-43c4-8fc6-9ee4efb8dd27": {
+      "original": "A 10 year old boy presents with midline swelling arising from cerebellum the diagnosis is –",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "What is the diagnosis for a 10-year-old boy who has developed a midline swelling originating from the cerebellum?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "What is the diagnosis for a 10-year-old boy who presents with swelling in the midline originating from the cerebellum?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "fd8d770d-784e-4dc2-83b7-6f41f923be5f": {
+      "original": "White, spongy, folded thick mucosa is seen in",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "In which condition does the mucosa appear white, spongy, thick, and folded?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "In which condition is the mucosa observed to be thick, spongy, white, and folded?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "4f2920dd-315c-4f5a-9208-80a4c443ceab": {
+      "original": "A 50 years old lady, who has a known diagnosis of bronchial asthma, presented to the AIIMS emergency with complaints of severe breathlessness, diaphoresis and wheezing. On examination, you find that the patient is conscious with a respiratory rate of 30 per minute, blood pressure of 96/64 mm Hg and a pulse rate of 144 per minute. An aerial blood gas analysis showed a pH of 7.2, p02 of 50 mm Hg and pCO, of 70 mm Hg. How will you manage the patient?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A 50-year-old woman with a known history of bronchial asthma arrived at the AIIMS emergency department experiencing severe breathlessness, sweating, and wheezing. Upon examination, she is conscious with a respiratory rate of 30 breaths per minute, a blood pressure of 96/64 mm Hg, and a pulse rate of 144 beats per minute. An arterial blood gas test reveals a pH of 7.2, a pO2 of 50 mm Hg, and a pCO2 of 70 mm Hg. What management steps would you take for this patient?",
+          "attempts": 3,
+          "issues": [
+            "numbers differ"
+          ]
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 50-year-old woman with a known history of bronchial asthma arrived at the AIIMS emergency department experiencing severe shortness of breath, sweating, and wheezing. Upon examination, she is conscious, has a respiratory rate of 30 breaths per minute, a blood pressure of 96/64 mm Hg, and a pulse rate of 144 beats per minute. An arterial blood gas analysis shows a pH of 7.2, a pO2 of 50 mm Hg, and a pCO2 of 70 mm Hg. What is your approach to managing this patient?",
+          "attempts": 3,
+          "issues": [
+            "numbers differ"
+          ]
+        }
+      ]
+    }
+  },
+  "medqa": {
+    "medqa_814": {
+      "original": "A 21-year-old old college student is brought to the emergency department by his roommates because he has been \"acting strangely.\" Over the last 7 months, he has claimed to hear voices telling him that he must prepare for the end of the world. He used to be a straight A student but started failing exams recently due to his erratic behavior. Furthermore, there are periods of time where he does not sleep for several days and redecorates the entire apartment. During those times he spends huge amounts of money on online shopping. These periods usually last for about 2 weeks and happen every other month. On physical exam, he appears unkept and irritated. He seems to respond to invisible stimuli, and he jumps from topic to topic without clear focus. Which of the following is most consistent with this patient's presentation?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A 21-year-old college student is taken to the emergency department by his roommates due to \"strange\" behavior. For the past 7 months, he has reported hearing voices instructing him to prepare for the apocalypse. Formerly an excellent student with straight A's, he has begun failing exams as a result of his unpredictable actions. Additionally, he experiences episodes lasting about 2 weeks where he goes without sleep for several days, redecorates the entire apartment, and spends excessively on online shopping. These episodes occur every other month. On examination, he appears disheveled and agitated, responds to unseen stimuli, and frequently changes topics without maintaining a clear line of thought. Which diagnosis best aligns with this patient's symptoms?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 21-year-old college student is taken to the emergency department by his roommates due to his \"strange\" behavior. Over the past 7 months, he has reported hearing voices instructing him to prepare for the apocalypse. Formerly a straight-A student, he has begun failing exams because of his erratic actions. Additionally, he experiences episodes where he goes without sleep for several days, during which he completely redecorates the apartment. In these episodes, he also spends large sums of money on online purchases. These episodes typically last around 2 weeks and occur every other month. On physical examination, he appears disheveled and irritable, seems to react to unseen stimuli, and frequently jumps between topics without a clear focus. Which of the following best aligns with this patient's symptoms?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "medqa_192": {
+      "original": "A 7-day-old infant boy presents to an emergency department due to poor feeding. His parents are recent immigrants to the United States. He was born in a traditional home birth and has never seen a medical provider. Mom had no prenatal care, has no medical issues, and is unvaccinated. The baby had been breastfeeding well until 24 hours ago when mom noticed he started having trouble latching. In the last 12 hours, he has completely refused to feed. He has had a decreased number of wet diapers and has stooled twice in the last 24 hours. His temperature is 98.6°F (37.0°C), pulse is 180/min, respirations are 52/min, and blood pressure is 70/50 mmHg. On exam, the infant has increased tone, a clenched jaw, no head lag, and clenched hands. Initial screening bloodwork is normal. What is the most likely organism causing this infant's presentation?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A 7-day-old male infant is brought to the emergency department because of poor feeding. His parents are recent immigrants to the U.S. He was delivered at home in a traditional birth setting and has not yet been seen by a healthcare provider. The mother did not receive prenatal care, has no medical conditions, and is unvaccinated. The infant was breastfeeding adequately until 24 hours ago, when the mother noticed he began having difficulty latching. Over the past 12 hours, he has completely refused to eat. The infant has had fewer wet diapers and has passed stool twice in the past 24 hours. His vital signs include a temperature of 98.6°F (37.0°C), heart rate of 180/min, respiratory rate of 52/min, and blood pressure of 70/50 mmHg. Physical examination reveals increased muscle tone, a clenched jaw, no head lag, and clenched fists. Initial bloodwork results are normal. Which organism is most likely responsible for this infant's symptoms?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 7-day-old male infant is brought to the emergency department because of feeding difficulties. His parents recently immigrated to the United States. The child was delivered at home in a traditional setting and has not yet seen any healthcare provider. The mother did not receive prenatal care, has no known medical conditions, and is not vaccinated. The infant was breastfeeding well until 24 hours ago, when the mother observed that he began having difficulty latching. In the past 12 hours, he has completely refused to feed. He has fewer wet diapers and has had two bowel movements in the past 24 hours. His vital signs are: temperature 98.6°F (37.0°C), heart rate 180/min, respiratory rate 52/min, and blood pressure 70/50 mmHg. Physical examination reveals increased muscle tone, a clenched jaw, no head lag, and clenched fists. Initial blood tests show normal results. Which organism is most likely responsible for this infant's symptoms?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "medqa_933": {
+      "original": "A 53-year-old man with recurrent pancreatic adenocarcinoma is enrolled in a clinical trial for a novel chemotherapeutic agent that his physician believes may be beneficial to his condition. The novel drug was previously tested in a small population and is now undergoing a larger phase 3 trial in preparation for FDA approval. A dose-response trial had the following results:\n\n10 mg dose - 6/59 patients demonstrated improvement\n20 mg dose - 19/49 patients demonstrated improvement\n30 mg dose - 26/53 patients demonstrated improvement\n40 mg dose - 46/51 patients demonstrated improvement\n\nThe same trial also had the following safety profile:\n\n20 mg dose - 5/49 patients had a treatment related adverse event\n40 mg dose - 11/51 patients had a treatment related adverse event\n60 mg dose - 15/42 patients had a treatment related adverse event\n80 mg dose - 23/47 patients had a treatment related adverse event\n100 mg dose - 47/52 patients had a treatment related adverse event\n\nBased on this study, which of the following represents the most likely therapeutic index for this novel chemotherapeutic agent?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A 53-year-old male with recurrent pancreatic adenocarcinoma is participating in a clinical trial for a new chemotherapeutic drug that his doctor believes could be advantageous for his condition. This innovative drug, previously tested on a small group, is currently in a larger phase 3 trial to gain FDA approval. Results from a dose-response study showed:\n\n- 10 mg dose: 6 out of 59 patients showed improvement\n- 20 mg dose: 19 out of 49 patients showed improvement\n- 30 mg dose: 26 out of 53 patients showed improvement\n- 40 mg dose: 46 out of 51 patients showed improvement\n\nThe same study reported the following safety outcomes:\n\n- 20 mg dose: 5 out of 49 patients experienced a treatment-related adverse event\n- 40 mg dose: 11 out of 51 patients experienced a treatment-related adverse event\n- 60 mg dose: 15 out of 42 patients experienced a treatment-related adverse event\n- 80 mg dose: 23 out of 47 patients experienced a treatment-related adverse event\n- 100 mg dose: 47 out of 52 patients experienced a treatment-related adverse event\n\nFrom this data, which option most accurately reflects the therapeutic index of this novel chemotherapeutic drug?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 53-year-old male with recurrent pancreatic adenocarcinoma is participating in a clinical trial for a new chemotherapeutic drug that his doctor thinks might be advantageous for his condition. This new medication, previously tested on a small group, is now in a larger phase 3 trial aiming for FDA approval. A dose-response study yielded the following outcomes:\n\n10 mg dose - 6 out of 59 patients showed improvement  \n20 mg dose - 19 out of 49 patients showed improvement  \n30 mg dose - 26 out of 53 patients showed improvement  \n40 mg dose - 46 out of 51 patients showed improvement  \n\nThe trial also reported the following safety profile:\n\n20 mg dose - 5 out of 49 patients experienced a treatment-related adverse event  \n40 mg dose - 11 out of 51 patients experienced a treatment-related adverse event  \n60 mg dose - 15 out of 42 patients experienced a treatment-related adverse event  \n80 mg dose - 23 out of 47 patients experienced a treatment-related adverse event  \n100 mg dose - 47 out of 52 patients experienced a treatment-related adverse event  \n\nFrom this study, which of the following best represents the therapeutic index for this new chemotherapeutic drug?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "medqa_360": {
+      "original": "A 9-year-old boy is brought to a physician by his mother for evaluation of generalized weakness, increased urination, and increased thirst. The mother mentions that her boy is always tired, and seems to be getting worse. He prefers watching television rather than going out and playing with other kids. Furthermore, he has had frequent episodes of constipation since birth. Except for frequent cravings for salty foods, the boy eats a regular diet. The patient was delivered healthy and is fully immunized. The medical history is unremarkable, and he takes no medications. He has no siblings. His father is a banker and his mother is a librarian. The pulse is 90/min, the blood pressure is 110/75 mm Hg, and the respiratory rate is 15/min. He is in the bottom 10th percentile for height and weight according to his age. The remainder of the physical examination is unremarkable. He recently had a urinalysis that showed elevated urinary calcium excretion.\nAdditional lab testing results are as follows:\nSerum electrolytes\nSodium 135 mEq/L\nPotassium 3.2 mEq/L\nChloride 95 mEq/L\nPlasma renin activity 10 ng/mL/hr (normal, 0.5–3.3 ng/mL/hr)\nPlasma aldosterone concentration 20 ng/dL (normal, 2–9 ng/dL)\nWhat is the most likely diagnosis?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A mother brings her 9-year-old son to a doctor due to his generalized weakness, increased thirst, and urination. She notes that he is perpetually tired and worsening, preferring television to outdoor play with peers. He has experienced frequent constipation since birth and craves salty foods, although his diet is otherwise normal. Delivered healthy and fully vaccinated, the boy's medical history is uneventful, and he takes no medication. He has no siblings; his father works as a banker, and his mother is a librarian. His vital signs include a pulse of 90/min, blood pressure of 110/75 mm Hg, and respiratory rate of 15/min. He falls within the bottom 10th percentile for both height and weight for his age. The rest of the physical exam is normal. A recent urinalysis indicated high urinary calcium excretion. Further laboratory tests reveal: Serum sodium at 135 mEq/L, potassium at 3.2 mEq/L, chloride at 95 mEq/L, plasma renin activity at 10 ng/mL/hr (normal range is 0.5–3.3 ng/mL/hr), and plasma aldosterone concentration at 20 ng/dL (normal range is 2–9 ng/dL). What is the most likely diagnosis?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 9-year-old boy is brought to the doctor by his mother to investigate his generalized weakness, excessive urination, and increased thirst. The mother notes that her son is constantly tired, and his condition seems to be deteriorating. He favors watching television over playing outside with other children. Additionally, he has experienced frequent constipation since birth. Apart from having frequent cravings for salty foods, his diet is typical. He was born healthy and is up-to-date with vaccinations. His medical history is uneventful, and he is not on any medications. He is an only child. His father works as a banker, and his mother is a librarian. His vital signs include a pulse of 90 beats per minute, blood pressure of 110/75 mm Hg, and a respiratory rate of 15 breaths per minute. He is in the bottom 10th percentile for height and weight for his age. The rest of the physical examination reveals no abnormalities. A recent urinalysis indicated high urinary calcium excretion. Further laboratory tests show the following results:\nSerum electrolytes:\nSodium 135 mEq/L\nPotassium 3.2 mEq/L\nChloride 95 mEq/L\nPlasma renin activity 10 ng/mL/hr (normal range: 0.5–3.3 ng/mL/hr)\nPlasma aldosterone concentration 20 ng/dL (normal range: 2–9 ng/dL)\nWhat is the most probable diagnosis?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    },
+    "medqa_373": {
+      "original": "A 71-year-old woman with type 2 diabetes mellitus and hypertension comes to the emergency department because of a 3-day history of intermittent abdominal pain, vomiting, and obstipation. She has had multiple episodes of upper abdominal pain over the past year. She has smoked 1 pack of cigarettes daily for the past 30 years. Physical examination shows a distended abdomen with diffuse tenderness and high-pitched bowel sounds. An x-ray of the abdomen shows a dilated bowel, multiple air-fluid levels, and branching radiolucencies in the right infra-diaphragmatic region. Which of the following is the most likely cause of this patient's condition?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "A 71-year-old woman with a history of type 2 diabetes mellitus and hypertension presents to the emergency department due to a 3-day history of intermittent abdominal pain, vomiting, and lack of bowel movements. Over the past year, she has experienced several episodes of upper abdominal pain. She has a 30-year history of smoking one pack of cigarettes daily. On physical examination, her abdomen is distended, tender throughout, and exhibits high-pitched bowel sounds. An abdominal x-ray reveals dilated bowel loops, multiple air-fluid levels, and branching radiolucencies in the right infra-diaphragmatic area. What is the most likely cause of this patient's condition?",
+          "attempts": 3,
+          "issues": [
+            "numbers differ"
+          ]
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "A 71-year-old woman with a history of type 2 diabetes mellitus and hypertension presents to the emergency department with a 3-day history of intermittent abdominal pain, vomiting, and obstipation. Over the past year, she has experienced several episodes of upper abdominal pain. She has a 30-year history of smoking one pack of cigarettes daily. On physical examination, her abdomen is distended, with diffuse tenderness and high-pitched bowel sounds. An abdominal x-ray reveals a dilated bowel, multiple air-fluid levels, and branching radiolucencies in the right infra-diaphragmatic area. What is the most likely cause of this patient's condition?",
+          "attempts": 3,
+          "issues": [
+            "numbers differ"
+          ]
+        }
+      ]
+    }
+  },
+  "pubmedqa": {
+    "17691856": {
+      "original": "Midwives' competence: is it affected by working in a rural location?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "Does practicing in a rural area influence the competence of midwives?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Does working in a rural area influence the competence of midwives?",
+          "attempts": 2,
+          "issues": []
+        }
+      ]
+    },
+    "22301406": {
+      "original": "CYP2D6*4 allele and breast cancer risk: is there any association?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "Is there a link between the CYP2D6*4 allele and the risk of breast cancer?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Is there a link between the CYP2D6*4 allele and the risk of developing breast cancer?",
+          "attempts": 2,
+          "issues": []
+        }
+      ]
+    },
+    "26194560": {
+      "original": "Does cup-cage reconstruction with oversized cups provide initial stability in THA for osteoporotic acetabular fractures?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "Is initial stability achieved in THA for osteoporotic acetabular fractures when using cup-cage reconstruction with oversized cups?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Is initial stability in THA for osteoporotic acetabular fractures achieved with cup-cage reconstruction using oversized cups?",
+          "attempts": 2,
+          "issues": []
+        }
+      ]
+    },
+    "19593710": {
+      "original": "Could ESC (Electronic Stability Control) change the way we drive?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "Might Electronic Stability Control (ESC) alter our driving habits?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Might Electronic Stability Control (ESC) alter our driving habits?",
+          "attempts": 3,
+          "issues": [
+            "identical to the other paraphrase"
+          ]
+        }
+      ]
+    },
+    "24866606": {
+      "original": "Do emergency ultrasound fellowship programs impact emergency medicine residents' ultrasound education?",
+      "paraphrases": [
+        {
+          "paraphrase_index": 0,
+          "question": "How do emergency ultrasound fellowship programs influence the ultrasound training of emergency medicine residents?",
+          "attempts": 1,
+          "issues": []
+        },
+        {
+          "paraphrase_index": 1,
+          "question": "Do fellowship programs in emergency ultrasound influence the ultrasound training of emergency medicine residents?",
+          "attempts": 1,
+          "issues": []
+        }
+      ]
+    }
+  }
+}
